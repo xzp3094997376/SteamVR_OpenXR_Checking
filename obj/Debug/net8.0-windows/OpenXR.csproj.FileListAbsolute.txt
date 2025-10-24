@@ -1,0 +1,17 @@
+E:\WinForms\Test\WindowsDesktop\OpenXR\bin\Debug\net8.0-windows\OpenXR.exe
+E:\WinForms\Test\WindowsDesktop\OpenXR\bin\Debug\net8.0-windows\OpenXR.deps.json
+E:\WinForms\Test\WindowsDesktop\OpenXR\bin\Debug\net8.0-windows\OpenXR.runtimeconfig.json
+E:\WinForms\Test\WindowsDesktop\OpenXR\bin\Debug\net8.0-windows\OpenXR.dll
+E:\WinForms\Test\WindowsDesktop\OpenXR\bin\Debug\net8.0-windows\OpenXR.pdb
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.Form1.resources
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.csproj.GenerateResource.cache
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.GeneratedMSBuildEditorConfig.editorconfig
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.AssemblyInfoInputs.cache
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.AssemblyInfo.cs
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.csproj.CoreCompileInputs.cache
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.dll
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\refint\OpenXR.dll
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.pdb
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.genruntimeconfig.cache
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\ref\OpenXR.dll
+E:\WinForms\Test\WindowsDesktop\OpenXR\obj\Debug\net8.0-windows\OpenXR.Form2.resources
